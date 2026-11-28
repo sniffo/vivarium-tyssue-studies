@@ -1,4 +1,8 @@
 schema_version: 3
+simulator:
+  package: vivarium-tyssue
+  ref: 7c78f5cba694466639ffba0cd1b8bc02e5fb7364  # engine master; repoint to the 0.1.0 tag after the engine PR merges
+  registry: git
 name: lumen-liftoff
 created: '2026-06-27'
 status: in-progress
