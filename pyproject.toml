@@ -119,7 +119,7 @@ override-dependencies = [
 # should in principle override viva-biomodels' path source, but override-dependencies
 # above is the primary fix; this is belt-and-suspenders.
 [tool.uv.sources]
-vivarium-tyssue = { git = "https://github.com/vivarium-collective/vivarium-tyssue.git", tag = "0.1.0" }
+vivarium-tyssue = { git = "https://github.com/vivarium-collective/vivarium-tyssue.git", tag = "0.1.1" }
 # The pandas-3-compatible tyssue fork (adds VesselGeometry/model_factory_* and
 # patches get_opposite so cell_division/remove_face work under read-only pandas-3
 # arrays). Required for real topology ops (divisions/extrusions).
